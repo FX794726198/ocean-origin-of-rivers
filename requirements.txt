@@ -1,0 +1,18 @@
+# figures, tables and river accounting
+numpy>=2.0
+scipy
+pandas
+matplotlib>=3.9
+cartopy
+geopandas
+shapely
+contourpy
+pillow
+
+# tracer and downloads (tracer/)
+xarray
+zarr>=3
+gcsfs
+
+# only to render the relief layers of Figure 1 again (figures/fig01_relief.py)
+pyvista

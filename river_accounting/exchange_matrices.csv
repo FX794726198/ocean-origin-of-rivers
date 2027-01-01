@@ -1,0 +1,881 @@
+estimate,period,receiving_ocean,source_ocean,river_water_km3_per_year
+"ERA5, main estimate",1991-2020,Atlantic,Atlantic,13503.6
+"ERA5, main estimate",1991-2020,Atlantic,Pacific,1639.0
+"ERA5, main estimate",1991-2020,Atlantic,Indian,3255.3
+"ERA5, main estimate",1991-2020,Atlantic,Arctic,27.3
+"ERA5, main estimate",1991-2020,Pacific,Atlantic,1432.8
+"ERA5, main estimate",1991-2020,Pacific,Pacific,5211.8
+"ERA5, main estimate",1991-2020,Pacific,Indian,2090.0
+"ERA5, main estimate",1991-2020,Pacific,Arctic,8.0
+"ERA5, main estimate",1991-2020,Indian,Atlantic,654.1
+"ERA5, main estimate",1991-2020,Indian,Pacific,531.7
+"ERA5, main estimate",1991-2020,Indian,Indian,2802.5
+"ERA5, main estimate",1991-2020,Indian,Arctic,0.0
+"ERA5, main estimate",1991-2020,Arctic,Atlantic,2824.5
+"ERA5, main estimate",1991-2020,Arctic,Pacific,1738.0
+"ERA5, main estimate",1991-2020,Arctic,Indian,73.6
+"ERA5, main estimate",1991-2020,Arctic,Arctic,528.1
+"ERA5, observed discharge applied at each river mouth",,Atlantic,Atlantic,13914.5
+"ERA5, observed discharge applied at each river mouth",,Atlantic,Pacific,1613.7
+"ERA5, observed discharge applied at each river mouth",,Atlantic,Indian,2881.1
+"ERA5, observed discharge applied at each river mouth",,Atlantic,Arctic,15.9
+"ERA5, observed discharge applied at each river mouth",,Pacific,Atlantic,1703.1
+"ERA5, observed discharge applied at each river mouth",,Pacific,Pacific,4709.4
+"ERA5, observed discharge applied at each river mouth",,Pacific,Indian,2318.4
+"ERA5, observed discharge applied at each river mouth",,Pacific,Arctic,11.8
+"ERA5, observed discharge applied at each river mouth",,Indian,Atlantic,994.9
+"ERA5, observed discharge applied at each river mouth",,Indian,Pacific,381.3
+"ERA5, observed discharge applied at each river mouth",,Indian,Indian,2612.1
+"ERA5, observed discharge applied at each river mouth",,Indian,Arctic,0.0
+"ERA5, observed discharge applied at each river mouth",,Arctic,Atlantic,2699.2
+"ERA5, observed discharge applied at each river mouth",,Arctic,Pacific,1870.4
+"ERA5, observed discharge applied at each river mouth",,Arctic,Indian,82.1
+"ERA5, observed discharge applied at each river mouth",,Arctic,Arctic,512.5
+"One tracer layer, 5.6 degree grid",,Atlantic,Atlantic,12809.9
+"One tracer layer, 5.6 degree grid",,Atlantic,Pacific,1987.8
+"One tracer layer, 5.6 degree grid",,Atlantic,Indian,3534.9
+"One tracer layer, 5.6 degree grid",,Atlantic,Arctic,92.6
+"One tracer layer, 5.6 degree grid",,Pacific,Atlantic,1149.0
+"One tracer layer, 5.6 degree grid",,Pacific,Pacific,5059.6
+"One tracer layer, 5.6 degree grid",,Pacific,Indian,2480.6
+"One tracer layer, 5.6 degree grid",,Pacific,Arctic,53.5
+"One tracer layer, 5.6 degree grid",,Indian,Atlantic,778.2
+"One tracer layer, 5.6 degree grid",,Indian,Pacific,434.1
+"One tracer layer, 5.6 degree grid",,Indian,Indian,2768.6
+"One tracer layer, 5.6 degree grid",,Indian,Arctic,7.5
+"One tracer layer, 5.6 degree grid",,Arctic,Atlantic,2489.0
+"One tracer layer, 5.6 degree grid",,Arctic,Pacific,1864.7
+"One tracer layer, 5.6 degree grid",,Arctic,Indian,155.9
+"One tracer layer, 5.6 degree grid",,Arctic,Arctic,654.6
+Two tracer layers,,Atlantic,Atlantic,12923.0
+Two tracer layers,,Atlantic,Pacific,1985.5
+Two tracer layers,,Atlantic,Indian,3417.3
+Two tracer layers,,Atlantic,Arctic,99.4
+Two tracer layers,,Pacific,Atlantic,1096.6
+Two tracer layers,,Pacific,Pacific,5108.4
+Two tracer layers,,Pacific,Indian,2482.6
+Two tracer layers,,Pacific,Arctic,55.1
+Two tracer layers,,Indian,Atlantic,713.9
+Two tracer layers,,Indian,Pacific,459.5
+Two tracer layers,,Indian,Indian,2807.3
+Two tracer layers,,Indian,Arctic,7.6
+Two tracer layers,,Arctic,Atlantic,2483.7
+Two tracer layers,,Arctic,Pacific,1826.0
+Two tracer layers,,Arctic,Indian,212.6
+Two tracer layers,,Arctic,Arctic,641.9
+"Two tracer layers, no exchange",,Atlantic,Atlantic,13022.5
+"Two tracer layers, no exchange",,Atlantic,Pacific,1793.8
+"Two tracer layers, no exchange",,Atlantic,Indian,3508.1
+"Two tracer layers, no exchange",,Atlantic,Arctic,100.8
+"Two tracer layers, no exchange",,Pacific,Atlantic,1045.6
+"Two tracer layers, no exchange",,Pacific,Pacific,5196.9
+"Two tracer layers, no exchange",,Pacific,Indian,2451.8
+"Two tracer layers, no exchange",,Pacific,Arctic,48.4
+"Two tracer layers, no exchange",,Indian,Atlantic,594.3
+"Two tracer layers, no exchange",,Indian,Pacific,489.3
+"Two tracer layers, no exchange",,Indian,Indian,2898.2
+"Two tracer layers, no exchange",,Indian,Arctic,6.6
+"Two tracer layers, no exchange",,Arctic,Atlantic,2448.6
+"Two tracer layers, no exchange",,Arctic,Pacific,1791.0
+"Two tracer layers, no exchange",,Arctic,Indian,320.8
+"Two tracer layers, no exchange",,Arctic,Arctic,603.8
+"Two tracer layers, tenfold exchange",,Atlantic,Atlantic,12872.8
+"Two tracer layers, tenfold exchange",,Atlantic,Pacific,2027.0
+"Two tracer layers, tenfold exchange",,Atlantic,Indian,3425.8
+"Two tracer layers, tenfold exchange",,Atlantic,Arctic,99.5
+"Two tracer layers, tenfold exchange",,Pacific,Atlantic,1105.1
+"Two tracer layers, tenfold exchange",,Pacific,Pacific,5078.3
+"Two tracer layers, tenfold exchange",,Pacific,Indian,2502.6
+"Two tracer layers, tenfold exchange",,Pacific,Arctic,56.7
+"Two tracer layers, tenfold exchange",,Indian,Atlantic,737.0
+"Two tracer layers, tenfold exchange",,Indian,Pacific,449.9
+"Two tracer layers, tenfold exchange",,Indian,Indian,2793.6
+"Two tracer layers, tenfold exchange",,Indian,Arctic,7.9
+"Two tracer layers, tenfold exchange",,Arctic,Atlantic,2474.2
+"Two tracer layers, tenfold exchange",,Arctic,Pacific,1839.4
+"Two tracer layers, tenfold exchange",,Arctic,Indian,193.8
+"Two tracer layers, tenfold exchange",,Arctic,Arctic,656.9
+Particle tracking,,Atlantic,Atlantic,14532.2
+Particle tracking,,Atlantic,Pacific,1819.1
+Particle tracking,,Atlantic,Indian,1822.5
+Particle tracking,,Atlantic,Arctic,251.3
+Particle tracking,,Pacific,Atlantic,1560.4
+Particle tracking,,Pacific,Pacific,4722.7
+Particle tracking,,Pacific,Indian,2353.6
+Particle tracking,,Pacific,Arctic,106.0
+Particle tracking,,Indian,Atlantic,212.4
+Particle tracking,,Indian,Pacific,758.6
+Particle tracking,,Indian,Indian,3013.5
+Particle tracking,,Indian,Arctic,3.9
+Particle tracking,,Arctic,Atlantic,2776.6
+Particle tracking,,Arctic,Pacific,1597.2
+Particle tracking,,Arctic,Indian,315.2
+Particle tracking,,Arctic,Arctic,475.2
+"ERA5, 2024",,Atlantic,Atlantic,13181.8
+"ERA5, 2024",,Atlantic,Pacific,2336.2
+"ERA5, 2024",,Atlantic,Indian,2832.4
+"ERA5, 2024",,Atlantic,Arctic,74.9
+"ERA5, 2024",,Pacific,Atlantic,1163.7
+"ERA5, 2024",,Pacific,Pacific,5520.0
+"ERA5, 2024",,Pacific,Indian,2018.5
+"ERA5, 2024",,Pacific,Arctic,40.4
+"ERA5, 2024",,Indian,Atlantic,485.7
+"ERA5, 2024",,Indian,Pacific,781.9
+"ERA5, 2024",,Indian,Indian,2718.8
+"ERA5, 2024",,Indian,Arctic,2.0
+"ERA5, 2024",,Arctic,Atlantic,2539.9
+"ERA5, 2024",,Arctic,Pacific,1886.1
+"ERA5, 2024",,Arctic,Indian,130.7
+"ERA5, 2024",,Arctic,Arctic,607.5
+"ERA5, 2025",,Atlantic,Atlantic,14297.2
+"ERA5, 2025",,Atlantic,Pacific,1682.6
+"ERA5, 2025",,Atlantic,Indian,2359.7
+"ERA5, 2025",,Atlantic,Arctic,85.6
+"ERA5, 2025",,Pacific,Atlantic,1210.4
+"ERA5, 2025",,Pacific,Pacific,5416.3
+"ERA5, 2025",,Pacific,Indian,2077.1
+"ERA5, 2025",,Pacific,Arctic,39.0
+"ERA5, 2025",,Indian,Atlantic,449.8
+"ERA5, 2025",,Indian,Pacific,707.9
+"ERA5, 2025",,Indian,Indian,2829.1
+"ERA5, 2025",,Indian,Arctic,1.6
+"ERA5, 2025",,Arctic,Atlantic,2664.8
+"ERA5, 2025",,Arctic,Pacific,1738.0
+"ERA5, 2025",,Arctic,Indian,135.0
+"ERA5, 2025",,Arctic,Arctic,626.3
+"CFSv2, 2024",,Atlantic,Atlantic,11497.0
+"CFSv2, 2024",,Atlantic,Pacific,1872.9
+"CFSv2, 2024",,Atlantic,Indian,4996.4
+"CFSv2, 2024",,Atlantic,Arctic,58.9
+"CFSv2, 2024",,Pacific,Atlantic,1079.7
+"CFSv2, 2024",,Pacific,Pacific,5648.2
+"CFSv2, 2024",,Pacific,Indian,1977.2
+"CFSv2, 2024",,Pacific,Arctic,37.6
+"CFSv2, 2024",,Indian,Atlantic,478.5
+"CFSv2, 2024",,Indian,Pacific,753.5
+"CFSv2, 2024",,Indian,Indian,2754.0
+"CFSv2, 2024",,Indian,Arctic,2.4
+"CFSv2, 2024",,Arctic,Atlantic,2569.5
+"CFSv2, 2024",,Arctic,Pacific,1875.7
+"CFSv2, 2024",,Arctic,Indian,114.5
+"CFSv2, 2024",,Arctic,Arctic,604.5
+"CFSv2, 2025",,Atlantic,Atlantic,12879.2
+"CFSv2, 2025",,Atlantic,Pacific,1495.8
+"CFSv2, 2025",,Atlantic,Indian,3967.2
+"CFSv2, 2025",,Atlantic,Arctic,83.1
+"CFSv2, 2025",,Pacific,Atlantic,1180.4
+"CFSv2, 2025",,Pacific,Pacific,5534.5
+"CFSv2, 2025",,Pacific,Indian,1985.4
+"CFSv2, 2025",,Pacific,Arctic,42.3
+"CFSv2, 2025",,Indian,Atlantic,447.8
+"CFSv2, 2025",,Indian,Pacific,772.5
+"CFSv2, 2025",,Indian,Indian,2766.4
+"CFSv2, 2025",,Indian,Arctic,1.6
+"CFSv2, 2025",,Arctic,Atlantic,2741.2
+"CFSv2, 2025",,Arctic,Pacific,1661.7
+"CFSv2, 2025",,Arctic,Indian,111.1
+"CFSv2, 2025",,Arctic,Arctic,650.2
+"CFSv2, 2026",,Atlantic,Atlantic,13208.7
+"CFSv2, 2026",,Atlantic,Pacific,1986.2
+"CFSv2, 2026",,Atlantic,Indian,3141.7
+"CFSv2, 2026",,Atlantic,Arctic,88.6
+"CFSv2, 2026",,Pacific,Atlantic,1626.9
+"CFSv2, 2026",,Pacific,Pacific,5119.6
+"CFSv2, 2026",,Pacific,Indian,1951.4
+"CFSv2, 2026",,Pacific,Arctic,44.7
+"CFSv2, 2026",,Indian,Atlantic,720.4
+"CFSv2, 2026",,Indian,Pacific,539.7
+"CFSv2, 2026",,Indian,Indian,2726.3
+"CFSv2, 2026",,Indian,Arctic,1.9
+"CFSv2, 2026",,Arctic,Atlantic,2490.8
+"CFSv2, 2026",,Arctic,Pacific,1952.8
+"CFSv2, 2026",,Arctic,Indian,128.7
+"CFSv2, 2026",,Arctic,Arctic,591.9
+"Reversed winds, ERA5",,Atlantic,Atlantic,8258.6
+"Reversed winds, ERA5",,Atlantic,Pacific,7544.9
+"Reversed winds, ERA5",,Atlantic,Indian,1317.8
+"Reversed winds, ERA5",,Atlantic,Arctic,1303.9
+"Reversed winds, ERA5",,Pacific,Atlantic,1287.4
+"Reversed winds, ERA5",,Pacific,Pacific,5391.6
+"Reversed winds, ERA5",,Pacific,Indian,538.2
+"Reversed winds, ERA5",,Pacific,Arctic,1525.5
+"Reversed winds, ERA5",,Indian,Atlantic,480.6
+"Reversed winds, ERA5",,Indian,Pacific,2280.0
+"Reversed winds, ERA5",,Indian,Indian,610.4
+"Reversed winds, ERA5",,Indian,Arctic,617.4
+"Reversed winds, ERA5",,Arctic,Atlantic,893.2
+"Reversed winds, ERA5",,Arctic,Pacific,1093.5
+"Reversed winds, ERA5",,Arctic,Indian,0.6
+"Reversed winds, ERA5",,Arctic,Arctic,3176.9
+"Reversed winds, CFSv2, 2024",,Atlantic,Atlantic,8565.4
+"Reversed winds, CFSv2, 2024",,Atlantic,Pacific,7449.1
+"Reversed winds, CFSv2, 2024",,Atlantic,Indian,1100.5
+"Reversed winds, CFSv2, 2024",,Atlantic,Arctic,1310.2
+"Reversed winds, CFSv2, 2024",,Pacific,Atlantic,1350.5
+"Reversed winds, CFSv2, 2024",,Pacific,Pacific,4840.7
+"Reversed winds, CFSv2, 2024",,Pacific,Indian,1212.2
+"Reversed winds, CFSv2, 2024",,Pacific,Arctic,1339.2
+"Reversed winds, CFSv2, 2024",,Indian,Atlantic,591.9
+"Reversed winds, CFSv2, 2024",,Indian,Pacific,1801.5
+"Reversed winds, CFSv2, 2024",,Indian,Indian,1126.3
+"Reversed winds, CFSv2, 2024",,Indian,Arctic,468.6
+"Reversed winds, CFSv2, 2024",,Arctic,Atlantic,1173.1
+"Reversed winds, CFSv2, 2024",,Arctic,Pacific,1356.4
+"Reversed winds, CFSv2, 2024",,Arctic,Indian,8.9
+"Reversed winds, CFSv2, 2024",,Arctic,Arctic,2625.8
+"Reversed winds, CFSv2, 2025",,Atlantic,Atlantic,6628.8
+"Reversed winds, CFSv2, 2025",,Atlantic,Pacific,9617.8
+"Reversed winds, CFSv2, 2025",,Atlantic,Indian,1048.2
+"Reversed winds, CFSv2, 2025",,Atlantic,Arctic,1130.5
+"Reversed winds, CFSv2, 2025",,Pacific,Atlantic,1493.5
+"Reversed winds, CFSv2, 2025",,Pacific,Pacific,4806.0
+"Reversed winds, CFSv2, 2025",,Pacific,Indian,1102.5
+"Reversed winds, CFSv2, 2025",,Pacific,Arctic,1340.7
+"Reversed winds, CFSv2, 2025",,Indian,Atlantic,679.6
+"Reversed winds, CFSv2, 2025",,Indian,Pacific,1825.2
+"Reversed winds, CFSv2, 2025",,Indian,Indian,1060.6
+"Reversed winds, CFSv2, 2025",,Indian,Arctic,423.0
+"Reversed winds, CFSv2, 2025",,Arctic,Atlantic,1157.8
+"Reversed winds, CFSv2, 2025",,Arctic,Pacific,1513.7
+"Reversed winds, CFSv2, 2025",,Arctic,Indian,8.9
+"Reversed winds, CFSv2, 2025",,Arctic,Arctic,2483.7
+CanESM5,1985-2014,Atlantic,Atlantic,10760.7
+CanESM5,1985-2014,Atlantic,Pacific,2158.8
+CanESM5,1985-2014,Atlantic,Indian,4523.3
+CanESM5,1985-2014,Atlantic,Arctic,39.2
+CanESM5,1985-2014,Pacific,Atlantic,2372.5
+CanESM5,1985-2014,Pacific,Pacific,6951.0
+CanESM5,1985-2014,Pacific,Indian,3047.9
+CanESM5,1985-2014,Pacific,Arctic,34.0
+CanESM5,1985-2014,Indian,Atlantic,501.1
+CanESM5,1985-2014,Indian,Pacific,717.6
+CanESM5,1985-2014,Indian,Indian,2236.0
+CanESM5,1985-2014,Indian,Arctic,0.3
+CanESM5,1985-2014,Arctic,Atlantic,2199.8
+CanESM5,1985-2014,Arctic,Pacific,1879.6
+CanESM5,1985-2014,Arctic,Indian,99.7
+CanESM5,1985-2014,Arctic,Arctic,316.1
+CanESM5,2071-2100 SSP5-8.5,Atlantic,Atlantic,9481.5
+CanESM5,2071-2100 SSP5-8.5,Atlantic,Pacific,2255.1
+CanESM5,2071-2100 SSP5-8.5,Atlantic,Indian,4547.2
+CanESM5,2071-2100 SSP5-8.5,Atlantic,Arctic,67.9
+CanESM5,2071-2100 SSP5-8.5,Pacific,Atlantic,2788.0
+CanESM5,2071-2100 SSP5-8.5,Pacific,Pacific,8237.7
+CanESM5,2071-2100 SSP5-8.5,Pacific,Indian,3945.1
+CanESM5,2071-2100 SSP5-8.5,Pacific,Arctic,107.6
+CanESM5,2071-2100 SSP5-8.5,Indian,Atlantic,651.1
+CanESM5,2071-2100 SSP5-8.5,Indian,Pacific,831.4
+CanESM5,2071-2100 SSP5-8.5,Indian,Indian,3055.2
+CanESM5,2071-2100 SSP5-8.5,Indian,Arctic,1.4
+CanESM5,2071-2100 SSP5-8.5,Arctic,Atlantic,2714.6
+CanESM5,2071-2100 SSP5-8.5,Arctic,Pacific,2634.0
+CanESM5,2071-2100 SSP5-8.5,Arctic,Indian,268.5
+CanESM5,2071-2100 SSP5-8.5,Arctic,Arctic,594.9
+CNRM-ESM2-1,1985-2014,Atlantic,Atlantic,10835.8
+CNRM-ESM2-1,1985-2014,Atlantic,Pacific,2409.6
+CNRM-ESM2-1,1985-2014,Atlantic,Indian,3332.1
+CNRM-ESM2-1,1985-2014,Atlantic,Arctic,72.6
+CNRM-ESM2-1,1985-2014,Pacific,Atlantic,2029.8
+CNRM-ESM2-1,1985-2014,Pacific,Pacific,8069.9
+CNRM-ESM2-1,1985-2014,Pacific,Indian,2368.3
+CNRM-ESM2-1,1985-2014,Pacific,Arctic,57.3
+CNRM-ESM2-1,1985-2014,Indian,Atlantic,723.6
+CNRM-ESM2-1,1985-2014,Indian,Pacific,664.9
+CNRM-ESM2-1,1985-2014,Indian,Indian,3373.6
+CNRM-ESM2-1,1985-2014,Indian,Arctic,1.3
+CNRM-ESM2-1,1985-2014,Arctic,Atlantic,2187.5
+CNRM-ESM2-1,1985-2014,Arctic,Pacific,1647.1
+CNRM-ESM2-1,1985-2014,Arctic,Indian,107.8
+CNRM-ESM2-1,1985-2014,Arctic,Arctic,570.2
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Atlantic,Atlantic,10396.0
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Atlantic,Pacific,2574.4
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Atlantic,Indian,3618.6
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Atlantic,Arctic,89.0
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Pacific,Atlantic,2419.7
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Pacific,Pacific,8478.0
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Pacific,Indian,2352.8
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Pacific,Arctic,75.8
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Indian,Atlantic,730.2
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Indian,Pacific,798.9
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Indian,Indian,3333.5
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Indian,Arctic,1.6
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Arctic,Atlantic,2469.9
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Arctic,Pacific,1869.4
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Arctic,Indian,133.9
+CNRM-ESM2-1,2071-2100 SSP2-4.5,Arctic,Arctic,699.2
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Atlantic,Atlantic,10216.2
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Atlantic,Pacific,2609.7
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Atlantic,Indian,4189.9
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Atlantic,Arctic,92.9
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Pacific,Atlantic,2777.1
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Pacific,Pacific,8958.9
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Pacific,Indian,2505.2
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Pacific,Arctic,93.2
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Indian,Atlantic,818.4
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Indian,Pacific,945.7
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Indian,Indian,3483.8
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Indian,Arctic,2.4
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Arctic,Atlantic,2626.7
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Arctic,Pacific,2096.6
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Arctic,Indian,150.2
+CNRM-ESM2-1,2071-2100 SSP5-8.5,Arctic,Arctic,767.1
+MPI-ESM1-2-LR,1985-2014,Atlantic,Atlantic,6723.0
+MPI-ESM1-2-LR,1985-2014,Atlantic,Pacific,1685.1
+MPI-ESM1-2-LR,1985-2014,Atlantic,Indian,1451.9
+MPI-ESM1-2-LR,1985-2014,Atlantic,Arctic,65.1
+MPI-ESM1-2-LR,1985-2014,Pacific,Atlantic,1157.0
+MPI-ESM1-2-LR,1985-2014,Pacific,Pacific,5115.5
+MPI-ESM1-2-LR,1985-2014,Pacific,Indian,1872.3
+MPI-ESM1-2-LR,1985-2014,Pacific,Arctic,38.4
+MPI-ESM1-2-LR,1985-2014,Indian,Atlantic,342.4
+MPI-ESM1-2-LR,1985-2014,Indian,Pacific,434.4
+MPI-ESM1-2-LR,1985-2014,Indian,Indian,1713.8
+MPI-ESM1-2-LR,1985-2014,Indian,Arctic,0.7
+MPI-ESM1-2-LR,1985-2014,Arctic,Atlantic,2475.8
+MPI-ESM1-2-LR,1985-2014,Arctic,Pacific,1821.2
+MPI-ESM1-2-LR,1985-2014,Arctic,Indian,117.3
+MPI-ESM1-2-LR,1985-2014,Arctic,Arctic,496.3
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Atlantic,Atlantic,6298.4
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Atlantic,Pacific,1679.5
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Atlantic,Indian,1830.4
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Atlantic,Arctic,73.8
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Pacific,Atlantic,1219.7
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Pacific,Pacific,5262.1
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Pacific,Indian,1921.9
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Pacific,Arctic,57.4
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Indian,Atlantic,300.1
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Indian,Pacific,449.7
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Indian,Indian,1727.5
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Indian,Arctic,0.8
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Arctic,Atlantic,2514.2
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Arctic,Pacific,1982.1
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Arctic,Indian,141.7
+MPI-ESM1-2-LR,2071-2100 SSP2-4.5,Arctic,Arctic,603.0
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Atlantic,Atlantic,6783.6
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Atlantic,Pacific,1739.6
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Atlantic,Indian,2549.2
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Atlantic,Arctic,68.3
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Pacific,Atlantic,1361.8
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Pacific,Pacific,6021.7
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Pacific,Indian,2255.2
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Pacific,Arctic,69.7
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Indian,Atlantic,330.7
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Indian,Pacific,567.5
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Indian,Indian,2069.3
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Indian,Arctic,1.0
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Arctic,Atlantic,2700.2
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Arctic,Pacific,2225.6
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Arctic,Indian,179.9
+MPI-ESM1-2-LR,2071-2100 SSP5-8.5,Arctic,Arctic,671.8
+IITM-ESM,1985-2014,Atlantic,Atlantic,5648.3
+IITM-ESM,1985-2014,Atlantic,Pacific,2049.4
+IITM-ESM,1985-2014,Atlantic,Indian,2014.2
+IITM-ESM,1985-2014,Atlantic,Arctic,61.4
+IITM-ESM,1985-2014,Pacific,Atlantic,1051.4
+IITM-ESM,1985-2014,Pacific,Pacific,4909.5
+IITM-ESM,1985-2014,Pacific,Indian,2117.5
+IITM-ESM,1985-2014,Pacific,Arctic,34.4
+IITM-ESM,1985-2014,Indian,Atlantic,345.3
+IITM-ESM,1985-2014,Indian,Pacific,192.4
+IITM-ESM,1985-2014,Indian,Indian,1617.5
+IITM-ESM,1985-2014,Indian,Arctic,1.2
+IITM-ESM,1985-2014,Arctic,Atlantic,1772.0
+IITM-ESM,1985-2014,Arctic,Pacific,1855.4
+IITM-ESM,1985-2014,Arctic,Indian,66.9
+IITM-ESM,1985-2014,Arctic,Arctic,526.2
+IITM-ESM,2071-2100 SSP5-8.5,Atlantic,Atlantic,6498.1
+IITM-ESM,2071-2100 SSP5-8.5,Atlantic,Pacific,2144.1
+IITM-ESM,2071-2100 SSP5-8.5,Atlantic,Indian,2528.8
+IITM-ESM,2071-2100 SSP5-8.5,Atlantic,Arctic,66.6
+IITM-ESM,2071-2100 SSP5-8.5,Pacific,Atlantic,1192.1
+IITM-ESM,2071-2100 SSP5-8.5,Pacific,Pacific,5113.0
+IITM-ESM,2071-2100 SSP5-8.5,Pacific,Indian,2108.4
+IITM-ESM,2071-2100 SSP5-8.5,Pacific,Arctic,72.1
+IITM-ESM,2071-2100 SSP5-8.5,Indian,Atlantic,339.8
+IITM-ESM,2071-2100 SSP5-8.5,Indian,Pacific,285.4
+IITM-ESM,2071-2100 SSP5-8.5,Indian,Indian,1827.9
+IITM-ESM,2071-2100 SSP5-8.5,Indian,Arctic,1.4
+IITM-ESM,2071-2100 SSP5-8.5,Arctic,Atlantic,2103.5
+IITM-ESM,2071-2100 SSP5-8.5,Arctic,Pacific,2035.0
+IITM-ESM,2071-2100 SSP5-8.5,Arctic,Indian,82.3
+IITM-ESM,2071-2100 SSP5-8.5,Arctic,Arctic,670.1
+INM-CM5-0,1985-2014,Atlantic,Atlantic,10706.0
+INM-CM5-0,1985-2014,Atlantic,Pacific,1916.8
+INM-CM5-0,1985-2014,Atlantic,Indian,1486.4
+INM-CM5-0,1985-2014,Atlantic,Arctic,65.1
+INM-CM5-0,1985-2014,Pacific,Atlantic,2792.0
+INM-CM5-0,1985-2014,Pacific,Pacific,8261.6
+INM-CM5-0,1985-2014,Pacific,Indian,3123.6
+INM-CM5-0,1985-2014,Pacific,Arctic,43.1
+INM-CM5-0,1985-2014,Indian,Atlantic,1131.2
+INM-CM5-0,1985-2014,Indian,Pacific,1163.7
+INM-CM5-0,1985-2014,Indian,Indian,3615.0
+INM-CM5-0,1985-2014,Indian,Arctic,1.9
+INM-CM5-0,1985-2014,Arctic,Atlantic,1993.3
+INM-CM5-0,1985-2014,Arctic,Pacific,1725.2
+INM-CM5-0,1985-2014,Arctic,Indian,48.3
+INM-CM5-0,1985-2014,Arctic,Arctic,500.5
+INM-CM5-0,2071-2100 SSP2-4.5,Atlantic,Atlantic,9868.1
+INM-CM5-0,2071-2100 SSP2-4.5,Atlantic,Pacific,1933.8
+INM-CM5-0,2071-2100 SSP2-4.5,Atlantic,Indian,1739.0
+INM-CM5-0,2071-2100 SSP2-4.5,Atlantic,Arctic,71.1
+INM-CM5-0,2071-2100 SSP2-4.5,Pacific,Atlantic,2852.3
+INM-CM5-0,2071-2100 SSP2-4.5,Pacific,Pacific,9124.2
+INM-CM5-0,2071-2100 SSP2-4.5,Pacific,Indian,3270.8
+INM-CM5-0,2071-2100 SSP2-4.5,Pacific,Arctic,60.9
+INM-CM5-0,2071-2100 SSP2-4.5,Indian,Atlantic,1292.9
+INM-CM5-0,2071-2100 SSP2-4.5,Indian,Pacific,1395.0
+INM-CM5-0,2071-2100 SSP2-4.5,Indian,Indian,4072.8
+INM-CM5-0,2071-2100 SSP2-4.5,Indian,Arctic,3.5
+INM-CM5-0,2071-2100 SSP2-4.5,Arctic,Atlantic,2144.5
+INM-CM5-0,2071-2100 SSP2-4.5,Arctic,Pacific,1910.8
+INM-CM5-0,2071-2100 SSP2-4.5,Arctic,Indian,61.9
+INM-CM5-0,2071-2100 SSP2-4.5,Arctic,Arctic,617.4
+INM-CM5-0,2071-2100 SSP5-8.5,Atlantic,Atlantic,9810.1
+INM-CM5-0,2071-2100 SSP5-8.5,Atlantic,Pacific,2013.2
+INM-CM5-0,2071-2100 SSP5-8.5,Atlantic,Indian,2156.0
+INM-CM5-0,2071-2100 SSP5-8.5,Atlantic,Arctic,86.0
+INM-CM5-0,2071-2100 SSP5-8.5,Pacific,Atlantic,3000.4
+INM-CM5-0,2071-2100 SSP5-8.5,Pacific,Pacific,9730.6
+INM-CM5-0,2071-2100 SSP5-8.5,Pacific,Indian,3203.0
+INM-CM5-0,2071-2100 SSP5-8.5,Pacific,Arctic,77.0
+INM-CM5-0,2071-2100 SSP5-8.5,Indian,Atlantic,1338.8
+INM-CM5-0,2071-2100 SSP5-8.5,Indian,Pacific,1571.4
+INM-CM5-0,2071-2100 SSP5-8.5,Indian,Indian,4447.0
+INM-CM5-0,2071-2100 SSP5-8.5,Indian,Arctic,5.2
+INM-CM5-0,2071-2100 SSP5-8.5,Arctic,Atlantic,2280.5
+INM-CM5-0,2071-2100 SSP5-8.5,Arctic,Pacific,2083.3
+INM-CM5-0,2071-2100 SSP5-8.5,Arctic,Indian,73.6
+INM-CM5-0,2071-2100 SSP5-8.5,Arctic,Arctic,674.6
+INM-CM4-8,1985-2014,Atlantic,Atlantic,10266.6
+INM-CM4-8,1985-2014,Atlantic,Pacific,1546.2
+INM-CM4-8,1985-2014,Atlantic,Indian,1135.3
+INM-CM4-8,1985-2014,Atlantic,Arctic,66.0
+INM-CM4-8,1985-2014,Pacific,Atlantic,2653.6
+INM-CM4-8,1985-2014,Pacific,Pacific,8111.1
+INM-CM4-8,1985-2014,Pacific,Indian,2649.6
+INM-CM4-8,1985-2014,Pacific,Arctic,41.4
+INM-CM4-8,1985-2014,Indian,Atlantic,1153.7
+INM-CM4-8,1985-2014,Indian,Pacific,1277.9
+INM-CM4-8,1985-2014,Indian,Indian,3800.9
+INM-CM4-8,1985-2014,Indian,Arctic,2.2
+INM-CM4-8,1985-2014,Arctic,Atlantic,2044.8
+INM-CM4-8,1985-2014,Arctic,Pacific,1735.3
+INM-CM4-8,1985-2014,Arctic,Indian,49.3
+INM-CM4-8,1985-2014,Arctic,Arctic,491.4
+INM-CM4-8,2071-2100 SSP2-4.5,Atlantic,Atlantic,10219.7
+INM-CM4-8,2071-2100 SSP2-4.5,Atlantic,Pacific,1588.9
+INM-CM4-8,2071-2100 SSP2-4.5,Atlantic,Indian,1540.9
+INM-CM4-8,2071-2100 SSP2-4.5,Atlantic,Arctic,67.3
+INM-CM4-8,2071-2100 SSP2-4.5,Pacific,Atlantic,2775.5
+INM-CM4-8,2071-2100 SSP2-4.5,Pacific,Pacific,9194.2
+INM-CM4-8,2071-2100 SSP2-4.5,Pacific,Indian,2719.7
+INM-CM4-8,2071-2100 SSP2-4.5,Pacific,Arctic,56.4
+INM-CM4-8,2071-2100 SSP2-4.5,Indian,Atlantic,1226.2
+INM-CM4-8,2071-2100 SSP2-4.5,Indian,Pacific,1588.5
+INM-CM4-8,2071-2100 SSP2-4.5,Indian,Indian,4188.6
+INM-CM4-8,2071-2100 SSP2-4.5,Indian,Arctic,3.3
+INM-CM4-8,2071-2100 SSP2-4.5,Arctic,Atlantic,2158.0
+INM-CM4-8,2071-2100 SSP2-4.5,Arctic,Pacific,1961.9
+INM-CM4-8,2071-2100 SSP2-4.5,Arctic,Indian,63.2
+INM-CM4-8,2071-2100 SSP2-4.5,Arctic,Arctic,536.6
+INM-CM4-8,2071-2100 SSP5-8.5,Atlantic,Atlantic,10504.7
+INM-CM4-8,2071-2100 SSP5-8.5,Atlantic,Pacific,1727.9
+INM-CM4-8,2071-2100 SSP5-8.5,Atlantic,Indian,2159.7
+INM-CM4-8,2071-2100 SSP5-8.5,Atlantic,Arctic,66.8
+INM-CM4-8,2071-2100 SSP5-8.5,Pacific,Atlantic,2908.3
+INM-CM4-8,2071-2100 SSP5-8.5,Pacific,Pacific,10123.6
+INM-CM4-8,2071-2100 SSP5-8.5,Pacific,Indian,2660.3
+INM-CM4-8,2071-2100 SSP5-8.5,Pacific,Arctic,72.8
+INM-CM4-8,2071-2100 SSP5-8.5,Indian,Atlantic,1286.0
+INM-CM4-8,2071-2100 SSP5-8.5,Indian,Pacific,1953.1
+INM-CM4-8,2071-2100 SSP5-8.5,Indian,Indian,4507.7
+INM-CM4-8,2071-2100 SSP5-8.5,Indian,Arctic,4.5
+INM-CM4-8,2071-2100 SSP5-8.5,Arctic,Atlantic,2259.5
+INM-CM4-8,2071-2100 SSP5-8.5,Arctic,Pacific,2176.0
+INM-CM4-8,2071-2100 SSP5-8.5,Arctic,Indian,79.8
+INM-CM4-8,2071-2100 SSP5-8.5,Arctic,Arctic,593.3
+IPSL-CM6A-LR,1985-2014,Atlantic,Atlantic,14125.2
+IPSL-CM6A-LR,1985-2014,Atlantic,Pacific,2631.9
+IPSL-CM6A-LR,1985-2014,Atlantic,Indian,4246.4
+IPSL-CM6A-LR,1985-2014,Atlantic,Arctic,79.4
+IPSL-CM6A-LR,1985-2014,Pacific,Atlantic,2626.8
+IPSL-CM6A-LR,1985-2014,Pacific,Pacific,11632.2
+IPSL-CM6A-LR,1985-2014,Pacific,Indian,2868.5
+IPSL-CM6A-LR,1985-2014,Pacific,Arctic,54.1
+IPSL-CM6A-LR,1985-2014,Indian,Atlantic,832.4
+IPSL-CM6A-LR,1985-2014,Indian,Pacific,1705.1
+IPSL-CM6A-LR,1985-2014,Indian,Indian,4270.0
+IPSL-CM6A-LR,1985-2014,Indian,Arctic,1.5
+IPSL-CM6A-LR,1985-2014,Arctic,Atlantic,2149.2
+IPSL-CM6A-LR,1985-2014,Arctic,Pacific,2022.4
+IPSL-CM6A-LR,1985-2014,Arctic,Indian,88.1
+IPSL-CM6A-LR,1985-2014,Arctic,Arctic,539.7
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Atlantic,Atlantic,13945.4
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Atlantic,Pacific,2986.0
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Atlantic,Indian,4994.1
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Atlantic,Arctic,105.3
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Pacific,Atlantic,3033.5
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Pacific,Pacific,13533.7
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Pacific,Indian,3180.6
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Pacific,Arctic,92.1
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Indian,Atlantic,870.0
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Indian,Pacific,1980.6
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Indian,Indian,4638.0
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Indian,Arctic,2.6
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Arctic,Atlantic,2482.9
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Arctic,Pacific,2388.0
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Arctic,Indian,136.2
+IPSL-CM6A-LR,2071-2100 SSP2-4.5,Arctic,Arctic,801.9
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Atlantic,Atlantic,13679.9
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Atlantic,Pacific,3292.0
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Atlantic,Indian,5761.3
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Atlantic,Arctic,141.2
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Pacific,Atlantic,3462.1
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Pacific,Pacific,14507.7
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Pacific,Indian,3442.7
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Pacific,Arctic,134.0
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Indian,Atlantic,960.6
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Indian,Pacific,2235.7
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Indian,Indian,5264.5
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Indian,Arctic,5.6
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Arctic,Atlantic,2858.8
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Arctic,Pacific,2706.5
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Arctic,Indian,204.1
+IPSL-CM6A-LR,2071-2100 SSP5-8.5,Arctic,Arctic,1009.8
+CNRM-CM6-1,1985-2014,Atlantic,Atlantic,10448.1
+CNRM-CM6-1,1985-2014,Atlantic,Pacific,2436.4
+CNRM-CM6-1,1985-2014,Atlantic,Indian,3159.4
+CNRM-CM6-1,1985-2014,Atlantic,Arctic,75.2
+CNRM-CM6-1,1985-2014,Pacific,Atlantic,1974.0
+CNRM-CM6-1,1985-2014,Pacific,Pacific,7861.3
+CNRM-CM6-1,1985-2014,Pacific,Indian,2323.0
+CNRM-CM6-1,1985-2014,Pacific,Arctic,48.5
+CNRM-CM6-1,1985-2014,Indian,Atlantic,764.9
+CNRM-CM6-1,1985-2014,Indian,Pacific,682.8
+CNRM-CM6-1,1985-2014,Indian,Indian,3209.6
+CNRM-CM6-1,1985-2014,Indian,Arctic,1.1
+CNRM-CM6-1,1985-2014,Arctic,Atlantic,2141.2
+CNRM-CM6-1,1985-2014,Arctic,Pacific,1557.7
+CNRM-CM6-1,1985-2014,Arctic,Indian,100.1
+CNRM-CM6-1,1985-2014,Arctic,Arctic,521.7
+CNRM-CM6-1,2071-2100 SSP2-4.5,Atlantic,Atlantic,10144.5
+CNRM-CM6-1,2071-2100 SSP2-4.5,Atlantic,Pacific,2487.9
+CNRM-CM6-1,2071-2100 SSP2-4.5,Atlantic,Indian,3393.8
+CNRM-CM6-1,2071-2100 SSP2-4.5,Atlantic,Arctic,73.8
+CNRM-CM6-1,2071-2100 SSP2-4.5,Pacific,Atlantic,2306.5
+CNRM-CM6-1,2071-2100 SSP2-4.5,Pacific,Pacific,8469.2
+CNRM-CM6-1,2071-2100 SSP2-4.5,Pacific,Indian,2283.3
+CNRM-CM6-1,2071-2100 SSP2-4.5,Pacific,Arctic,72.3
+CNRM-CM6-1,2071-2100 SSP2-4.5,Indian,Atlantic,722.7
+CNRM-CM6-1,2071-2100 SSP2-4.5,Indian,Pacific,801.5
+CNRM-CM6-1,2071-2100 SSP2-4.5,Indian,Indian,3175.3
+CNRM-CM6-1,2071-2100 SSP2-4.5,Indian,Arctic,1.4
+CNRM-CM6-1,2071-2100 SSP2-4.5,Arctic,Atlantic,2328.6
+CNRM-CM6-1,2071-2100 SSP2-4.5,Arctic,Pacific,1798.6
+CNRM-CM6-1,2071-2100 SSP2-4.5,Arctic,Indian,127.7
+CNRM-CM6-1,2071-2100 SSP2-4.5,Arctic,Arctic,635.4
+CNRM-CM6-1,2071-2100 SSP5-8.5,Atlantic,Atlantic,9873.2
+CNRM-CM6-1,2071-2100 SSP5-8.5,Atlantic,Pacific,2723.5
+CNRM-CM6-1,2071-2100 SSP5-8.5,Atlantic,Indian,3745.5
+CNRM-CM6-1,2071-2100 SSP5-8.5,Atlantic,Arctic,90.1
+CNRM-CM6-1,2071-2100 SSP5-8.5,Pacific,Atlantic,2766.5
+CNRM-CM6-1,2071-2100 SSP5-8.5,Pacific,Pacific,8761.9
+CNRM-CM6-1,2071-2100 SSP5-8.5,Pacific,Indian,2437.9
+CNRM-CM6-1,2071-2100 SSP5-8.5,Pacific,Arctic,90.9
+CNRM-CM6-1,2071-2100 SSP5-8.5,Indian,Atlantic,824.9
+CNRM-CM6-1,2071-2100 SSP5-8.5,Indian,Pacific,905.5
+CNRM-CM6-1,2071-2100 SSP5-8.5,Indian,Indian,3468.6
+CNRM-CM6-1,2071-2100 SSP5-8.5,Indian,Arctic,1.9
+CNRM-CM6-1,2071-2100 SSP5-8.5,Arctic,Atlantic,2658.0
+CNRM-CM6-1,2071-2100 SSP5-8.5,Arctic,Pacific,2165.0
+CNRM-CM6-1,2071-2100 SSP5-8.5,Arctic,Indian,171.3
+CNRM-CM6-1,2071-2100 SSP5-8.5,Arctic,Arctic,732.6
+MRI-ESM2-0,1985-2014,Atlantic,Atlantic,12310.6
+MRI-ESM2-0,1985-2014,Atlantic,Pacific,2466.2
+MRI-ESM2-0,1985-2014,Atlantic,Indian,3442.7
+MRI-ESM2-0,1985-2014,Atlantic,Arctic,65.7
+MRI-ESM2-0,1985-2014,Pacific,Atlantic,1969.4
+MRI-ESM2-0,1985-2014,Pacific,Pacific,8120.1
+MRI-ESM2-0,1985-2014,Pacific,Indian,2198.5
+MRI-ESM2-0,1985-2014,Pacific,Arctic,46.1
+MRI-ESM2-0,1985-2014,Indian,Atlantic,587.3
+MRI-ESM2-0,1985-2014,Indian,Pacific,729.8
+MRI-ESM2-0,1985-2014,Indian,Indian,1817.8
+MRI-ESM2-0,1985-2014,Indian,Arctic,0.5
+MRI-ESM2-0,1985-2014,Arctic,Atlantic,2294.3
+MRI-ESM2-0,1985-2014,Arctic,Pacific,1878.4
+MRI-ESM2-0,1985-2014,Arctic,Indian,81.7
+MRI-ESM2-0,1985-2014,Arctic,Arctic,540.7
+MRI-ESM2-0,2071-2100 SSP2-4.5,Atlantic,Atlantic,12238.1
+MRI-ESM2-0,2071-2100 SSP2-4.5,Atlantic,Pacific,2594.5
+MRI-ESM2-0,2071-2100 SSP2-4.5,Atlantic,Indian,3701.0
+MRI-ESM2-0,2071-2100 SSP2-4.5,Atlantic,Arctic,79.4
+MRI-ESM2-0,2071-2100 SSP2-4.5,Pacific,Atlantic,2233.5
+MRI-ESM2-0,2071-2100 SSP2-4.5,Pacific,Pacific,8189.4
+MRI-ESM2-0,2071-2100 SSP2-4.5,Pacific,Indian,2281.4
+MRI-ESM2-0,2071-2100 SSP2-4.5,Pacific,Arctic,74.1
+MRI-ESM2-0,2071-2100 SSP2-4.5,Indian,Atlantic,608.0
+MRI-ESM2-0,2071-2100 SSP2-4.5,Indian,Pacific,764.8
+MRI-ESM2-0,2071-2100 SSP2-4.5,Indian,Indian,1809.9
+MRI-ESM2-0,2071-2100 SSP2-4.5,Indian,Arctic,0.9
+MRI-ESM2-0,2071-2100 SSP2-4.5,Arctic,Atlantic,2405.3
+MRI-ESM2-0,2071-2100 SSP2-4.5,Arctic,Pacific,2162.8
+MRI-ESM2-0,2071-2100 SSP2-4.5,Arctic,Indian,117.6
+MRI-ESM2-0,2071-2100 SSP2-4.5,Arctic,Arctic,706.4
+MRI-ESM2-0,2071-2100 SSP5-8.5,Atlantic,Atlantic,11425.8
+MRI-ESM2-0,2071-2100 SSP5-8.5,Atlantic,Pacific,2663.6
+MRI-ESM2-0,2071-2100 SSP5-8.5,Atlantic,Indian,3115.1
+MRI-ESM2-0,2071-2100 SSP5-8.5,Atlantic,Arctic,84.9
+MRI-ESM2-0,2071-2100 SSP5-8.5,Pacific,Atlantic,2245.3
+MRI-ESM2-0,2071-2100 SSP5-8.5,Pacific,Pacific,8007.3
+MRI-ESM2-0,2071-2100 SSP5-8.5,Pacific,Indian,2363.1
+MRI-ESM2-0,2071-2100 SSP5-8.5,Pacific,Arctic,78.4
+MRI-ESM2-0,2071-2100 SSP5-8.5,Indian,Atlantic,715.8
+MRI-ESM2-0,2071-2100 SSP5-8.5,Indian,Pacific,754.6
+MRI-ESM2-0,2071-2100 SSP5-8.5,Indian,Indian,2003.7
+MRI-ESM2-0,2071-2100 SSP5-8.5,Indian,Arctic,1.5
+MRI-ESM2-0,2071-2100 SSP5-8.5,Arctic,Atlantic,2584.4
+MRI-ESM2-0,2071-2100 SSP5-8.5,Arctic,Pacific,2346.2
+MRI-ESM2-0,2071-2100 SSP5-8.5,Arctic,Indian,140.0
+MRI-ESM2-0,2071-2100 SSP5-8.5,Arctic,Arctic,772.6
+GFDL-CM4,1985-2014,Atlantic,Atlantic,10108.0
+GFDL-CM4,1985-2014,Atlantic,Pacific,2042.2
+GFDL-CM4,1985-2014,Atlantic,Indian,3699.8
+GFDL-CM4,1985-2014,Atlantic,Arctic,63.5
+GFDL-CM4,1985-2014,Pacific,Atlantic,1654.9
+GFDL-CM4,1985-2014,Pacific,Pacific,6563.7
+GFDL-CM4,1985-2014,Pacific,Indian,2445.3
+GFDL-CM4,1985-2014,Pacific,Arctic,36.7
+GFDL-CM4,1985-2014,Indian,Atlantic,607.0
+GFDL-CM4,1985-2014,Indian,Pacific,572.4
+GFDL-CM4,1985-2014,Indian,Indian,2015.7
+GFDL-CM4,1985-2014,Indian,Arctic,0.5
+GFDL-CM4,1985-2014,Arctic,Atlantic,1991.6
+GFDL-CM4,1985-2014,Arctic,Pacific,1677.1
+GFDL-CM4,1985-2014,Arctic,Indian,52.3
+GFDL-CM4,1985-2014,Arctic,Arctic,477.0
+GFDL-CM4,2071-2100 SSP2-4.5,Atlantic,Atlantic,8838.7
+GFDL-CM4,2071-2100 SSP2-4.5,Atlantic,Pacific,1970.2
+GFDL-CM4,2071-2100 SSP2-4.5,Atlantic,Indian,3701.6
+GFDL-CM4,2071-2100 SSP2-4.5,Atlantic,Arctic,75.5
+GFDL-CM4,2071-2100 SSP2-4.5,Pacific,Atlantic,1863.7
+GFDL-CM4,2071-2100 SSP2-4.5,Pacific,Pacific,6977.2
+GFDL-CM4,2071-2100 SSP2-4.5,Pacific,Indian,2719.2
+GFDL-CM4,2071-2100 SSP2-4.5,Pacific,Arctic,60.3
+GFDL-CM4,2071-2100 SSP2-4.5,Indian,Atlantic,605.8
+GFDL-CM4,2071-2100 SSP2-4.5,Indian,Pacific,651.7
+GFDL-CM4,2071-2100 SSP2-4.5,Indian,Indian,2177.9
+GFDL-CM4,2071-2100 SSP2-4.5,Indian,Arctic,1.0
+GFDL-CM4,2071-2100 SSP2-4.5,Arctic,Atlantic,2204.1
+GFDL-CM4,2071-2100 SSP2-4.5,Arctic,Pacific,1869.9
+GFDL-CM4,2071-2100 SSP2-4.5,Arctic,Indian,73.3
+GFDL-CM4,2071-2100 SSP2-4.5,Arctic,Arctic,605.2
+GFDL-CM4,2071-2100 SSP5-8.5,Atlantic,Atlantic,8456.0
+GFDL-CM4,2071-2100 SSP5-8.5,Atlantic,Pacific,2154.0
+GFDL-CM4,2071-2100 SSP5-8.5,Atlantic,Indian,4068.1
+GFDL-CM4,2071-2100 SSP5-8.5,Atlantic,Arctic,84.0
+GFDL-CM4,2071-2100 SSP5-8.5,Pacific,Atlantic,1987.2
+GFDL-CM4,2071-2100 SSP5-8.5,Pacific,Pacific,7532.4
+GFDL-CM4,2071-2100 SSP5-8.5,Pacific,Indian,3004.8
+GFDL-CM4,2071-2100 SSP5-8.5,Pacific,Arctic,81.7
+GFDL-CM4,2071-2100 SSP5-8.5,Indian,Atlantic,657.0
+GFDL-CM4,2071-2100 SSP5-8.5,Indian,Pacific,752.7
+GFDL-CM4,2071-2100 SSP5-8.5,Indian,Indian,2424.9
+GFDL-CM4,2071-2100 SSP5-8.5,Indian,Arctic,1.5
+GFDL-CM4,2071-2100 SSP5-8.5,Arctic,Atlantic,2211.9
+GFDL-CM4,2071-2100 SSP5-8.5,Arctic,Pacific,2031.5
+GFDL-CM4,2071-2100 SSP5-8.5,Arctic,Indian,90.1
+GFDL-CM4,2071-2100 SSP5-8.5,Arctic,Arctic,684.3
+CESM2-WACCM,1985-2014,Atlantic,Atlantic,12729.8
+CESM2-WACCM,1985-2014,Atlantic,Pacific,2043.4
+CESM2-WACCM,1985-2014,Atlantic,Indian,4218.9
+CESM2-WACCM,1985-2014,Atlantic,Arctic,64.0
+CESM2-WACCM,1985-2014,Pacific,Atlantic,2193.3
+CESM2-WACCM,1985-2014,Pacific,Pacific,8064.3
+CESM2-WACCM,1985-2014,Pacific,Indian,3816.5
+CESM2-WACCM,1985-2014,Pacific,Arctic,44.2
+CESM2-WACCM,1985-2014,Indian,Atlantic,970.8
+CESM2-WACCM,1985-2014,Indian,Pacific,1109.9
+CESM2-WACCM,1985-2014,Indian,Indian,3803.6
+CESM2-WACCM,1985-2014,Indian,Arctic,1.4
+CESM2-WACCM,1985-2014,Arctic,Atlantic,2481.4
+CESM2-WACCM,1985-2014,Arctic,Pacific,1884.4
+CESM2-WACCM,1985-2014,Arctic,Indian,106.5
+CESM2-WACCM,1985-2014,Arctic,Arctic,470.4
+CESM2-WACCM,2071-2100 SSP2-4.5,Atlantic,Atlantic,11366.2
+CESM2-WACCM,2071-2100 SSP2-4.5,Atlantic,Pacific,2435.3
+CESM2-WACCM,2071-2100 SSP2-4.5,Atlantic,Indian,4575.6
+CESM2-WACCM,2071-2100 SSP2-4.5,Atlantic,Arctic,71.0
+CESM2-WACCM,2071-2100 SSP2-4.5,Pacific,Atlantic,2536.4
+CESM2-WACCM,2071-2100 SSP2-4.5,Pacific,Pacific,8281.8
+CESM2-WACCM,2071-2100 SSP2-4.5,Pacific,Indian,3820.2
+CESM2-WACCM,2071-2100 SSP2-4.5,Pacific,Arctic,63.9
+CESM2-WACCM,2071-2100 SSP2-4.5,Indian,Atlantic,1094.0
+CESM2-WACCM,2071-2100 SSP2-4.5,Indian,Pacific,1105.3
+CESM2-WACCM,2071-2100 SSP2-4.5,Indian,Indian,3307.5
+CESM2-WACCM,2071-2100 SSP2-4.5,Indian,Arctic,2.9
+CESM2-WACCM,2071-2100 SSP2-4.5,Arctic,Atlantic,2449.2
+CESM2-WACCM,2071-2100 SSP2-4.5,Arctic,Pacific,2106.2
+CESM2-WACCM,2071-2100 SSP2-4.5,Arctic,Indian,132.9
+CESM2-WACCM,2071-2100 SSP2-4.5,Arctic,Arctic,511.7
+CESM2-WACCM,2071-2100 SSP5-8.5,Atlantic,Atlantic,10279.3
+CESM2-WACCM,2071-2100 SSP5-8.5,Atlantic,Pacific,2649.4
+CESM2-WACCM,2071-2100 SSP5-8.5,Atlantic,Indian,5211.5
+CESM2-WACCM,2071-2100 SSP5-8.5,Atlantic,Arctic,87.8
+CESM2-WACCM,2071-2100 SSP5-8.5,Pacific,Atlantic,2733.2
+CESM2-WACCM,2071-2100 SSP5-8.5,Pacific,Pacific,8370.0
+CESM2-WACCM,2071-2100 SSP5-8.5,Pacific,Indian,3763.9
+CESM2-WACCM,2071-2100 SSP5-8.5,Pacific,Arctic,83.9
+CESM2-WACCM,2071-2100 SSP5-8.5,Indian,Atlantic,1282.7
+CESM2-WACCM,2071-2100 SSP5-8.5,Indian,Pacific,1201.6
+CESM2-WACCM,2071-2100 SSP5-8.5,Indian,Indian,3274.7
+CESM2-WACCM,2071-2100 SSP5-8.5,Indian,Arctic,6.2
+CESM2-WACCM,2071-2100 SSP5-8.5,Arctic,Atlantic,2677.5
+CESM2-WACCM,2071-2100 SSP5-8.5,Arctic,Pacific,2363.2
+CESM2-WACCM,2071-2100 SSP5-8.5,Arctic,Indian,187.4
+CESM2-WACCM,2071-2100 SSP5-8.5,Arctic,Arctic,611.8
+CMCC-CM2-SR5,1985-2014,Atlantic,Atlantic,11789.0
+CMCC-CM2-SR5,1985-2014,Atlantic,Pacific,1745.3
+CMCC-CM2-SR5,1985-2014,Atlantic,Indian,3719.5
+CMCC-CM2-SR5,1985-2014,Atlantic,Arctic,59.1
+CMCC-CM2-SR5,1985-2014,Pacific,Atlantic,2129.1
+CMCC-CM2-SR5,1985-2014,Pacific,Pacific,8003.6
+CMCC-CM2-SR5,1985-2014,Pacific,Indian,3232.4
+CMCC-CM2-SR5,1985-2014,Pacific,Arctic,67.8
+CMCC-CM2-SR5,1985-2014,Indian,Atlantic,650.9
+CMCC-CM2-SR5,1985-2014,Indian,Pacific,1183.0
+CMCC-CM2-SR5,1985-2014,Indian,Indian,4387.6
+CMCC-CM2-SR5,1985-2014,Indian,Arctic,0.9
+CMCC-CM2-SR5,1985-2014,Arctic,Atlantic,2072.3
+CMCC-CM2-SR5,1985-2014,Arctic,Pacific,1732.7
+CMCC-CM2-SR5,1985-2014,Arctic,Indian,96.7
+CMCC-CM2-SR5,1985-2014,Arctic,Arctic,515.1
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Atlantic,Atlantic,11484.2
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Atlantic,Pacific,1885.2
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Atlantic,Indian,3828.2
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Atlantic,Arctic,84.3
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Pacific,Atlantic,2318.7
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Pacific,Pacific,9055.7
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Pacific,Indian,3334.0
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Pacific,Arctic,117.3
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Indian,Atlantic,722.0
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Indian,Pacific,1528.9
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Indian,Indian,4969.2
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Indian,Arctic,2.2
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Arctic,Atlantic,2244.5
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Arctic,Pacific,2071.3
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Arctic,Indian,149.9
+CMCC-CM2-SR5,2071-2100 SSP2-4.5,Arctic,Arctic,738.1
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Atlantic,Atlantic,10974.8
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Atlantic,Pacific,2145.4
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Atlantic,Indian,3859.9
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Atlantic,Arctic,98.1
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Pacific,Atlantic,2362.8
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Pacific,Pacific,9339.2
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Pacific,Indian,3885.0
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Pacific,Arctic,126.3
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Indian,Atlantic,818.3
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Indian,Pacific,1442.3
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Indian,Indian,5407.7
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Indian,Arctic,3.3
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Arctic,Atlantic,2402.9
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Arctic,Pacific,2266.4
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Arctic,Indian,187.1
+CMCC-CM2-SR5,2071-2100 SSP5-8.5,Arctic,Arctic,748.9
+NorESM2-MM,1985-2014,Atlantic,Atlantic,12942.3
+NorESM2-MM,1985-2014,Atlantic,Pacific,1600.4
+NorESM2-MM,1985-2014,Atlantic,Indian,2521.9
+NorESM2-MM,1985-2014,Atlantic,Arctic,50.4
+NorESM2-MM,1985-2014,Pacific,Atlantic,1588.5
+NorESM2-MM,1985-2014,Pacific,Pacific,7036.9
+NorESM2-MM,1985-2014,Pacific,Indian,3741.2
+NorESM2-MM,1985-2014,Pacific,Arctic,27.1
+NorESM2-MM,1985-2014,Indian,Atlantic,594.8
+NorESM2-MM,1985-2014,Indian,Pacific,966.8
+NorESM2-MM,1985-2014,Indian,Indian,3833.0
+NorESM2-MM,1985-2014,Indian,Arctic,0.6
+NorESM2-MM,1985-2014,Arctic,Atlantic,2485.7
+NorESM2-MM,1985-2014,Arctic,Pacific,1748.5
+NorESM2-MM,1985-2014,Arctic,Indian,126.5
+NorESM2-MM,1985-2014,Arctic,Arctic,336.1
+NorESM2-MM,2071-2100 SSP2-4.5,Atlantic,Atlantic,11255.5
+NorESM2-MM,2071-2100 SSP2-4.5,Atlantic,Pacific,1709.5
+NorESM2-MM,2071-2100 SSP2-4.5,Atlantic,Indian,2881.3
+NorESM2-MM,2071-2100 SSP2-4.5,Atlantic,Arctic,46.5
+NorESM2-MM,2071-2100 SSP2-4.5,Pacific,Atlantic,1662.8
+NorESM2-MM,2071-2100 SSP2-4.5,Pacific,Pacific,7146.5
+NorESM2-MM,2071-2100 SSP2-4.5,Pacific,Indian,3906.5
+NorESM2-MM,2071-2100 SSP2-4.5,Pacific,Arctic,43.3
+NorESM2-MM,2071-2100 SSP2-4.5,Indian,Atlantic,523.4
+NorESM2-MM,2071-2100 SSP2-4.5,Indian,Pacific,871.3
+NorESM2-MM,2071-2100 SSP2-4.5,Indian,Indian,3700.0
+NorESM2-MM,2071-2100 SSP2-4.5,Indian,Arctic,0.9
+NorESM2-MM,2071-2100 SSP2-4.5,Arctic,Atlantic,2484.0
+NorESM2-MM,2071-2100 SSP2-4.5,Arctic,Pacific,2013.2
+NorESM2-MM,2071-2100 SSP2-4.5,Arctic,Indian,158.1
+NorESM2-MM,2071-2100 SSP2-4.5,Arctic,Arctic,379.5
+NorESM2-MM,2071-2100 SSP5-8.5,Atlantic,Atlantic,10612.6
+NorESM2-MM,2071-2100 SSP5-8.5,Atlantic,Pacific,1844.0
+NorESM2-MM,2071-2100 SSP5-8.5,Atlantic,Indian,2984.5
+NorESM2-MM,2071-2100 SSP5-8.5,Atlantic,Arctic,53.8
+NorESM2-MM,2071-2100 SSP5-8.5,Pacific,Atlantic,1696.8
+NorESM2-MM,2071-2100 SSP5-8.5,Pacific,Pacific,7100.8
+NorESM2-MM,2071-2100 SSP5-8.5,Pacific,Indian,4071.2
+NorESM2-MM,2071-2100 SSP5-8.5,Pacific,Arctic,47.7
+NorESM2-MM,2071-2100 SSP5-8.5,Indian,Atlantic,574.4
+NorESM2-MM,2071-2100 SSP5-8.5,Indian,Pacific,897.9
+NorESM2-MM,2071-2100 SSP5-8.5,Indian,Indian,3917.0
+NorESM2-MM,2071-2100 SSP5-8.5,Indian,Arctic,1.4
+NorESM2-MM,2071-2100 SSP5-8.5,Arctic,Atlantic,2591.6
+NorESM2-MM,2071-2100 SSP5-8.5,Arctic,Pacific,2184.0
+NorESM2-MM,2071-2100 SSP5-8.5,Arctic,Indian,198.3
+NorESM2-MM,2071-2100 SSP5-8.5,Arctic,Arctic,419.9
+EC-Earth3,1985-2014,Atlantic,Atlantic,11146.5
+EC-Earth3,1985-2014,Atlantic,Pacific,1984.5
+EC-Earth3,1985-2014,Atlantic,Indian,2595.5
+EC-Earth3,1985-2014,Atlantic,Arctic,56.1
+EC-Earth3,1985-2014,Pacific,Atlantic,1723.6
+EC-Earth3,1985-2014,Pacific,Pacific,6206.2
+EC-Earth3,1985-2014,Pacific,Indian,2320.7
+EC-Earth3,1985-2014,Pacific,Arctic,47.6
+EC-Earth3,1985-2014,Indian,Atlantic,543.9
+EC-Earth3,1985-2014,Indian,Pacific,514.0
+EC-Earth3,1985-2014,Indian,Indian,2561.0
+EC-Earth3,1985-2014,Indian,Arctic,0.5
+EC-Earth3,1985-2014,Arctic,Atlantic,2106.7
+EC-Earth3,1985-2014,Arctic,Pacific,1672.2
+EC-Earth3,1985-2014,Arctic,Indian,76.8
+EC-Earth3,1985-2014,Arctic,Arctic,462.8
+EC-Earth3,2071-2100 SSP2-4.5,Atlantic,Atlantic,10383.1
+EC-Earth3,2071-2100 SSP2-4.5,Atlantic,Pacific,1977.7
+EC-Earth3,2071-2100 SSP2-4.5,Atlantic,Indian,2584.5
+EC-Earth3,2071-2100 SSP2-4.5,Atlantic,Arctic,70.2
+EC-Earth3,2071-2100 SSP2-4.5,Pacific,Atlantic,1925.2
+EC-Earth3,2071-2100 SSP2-4.5,Pacific,Pacific,6379.1
+EC-Earth3,2071-2100 SSP2-4.5,Pacific,Indian,2350.5
+EC-Earth3,2071-2100 SSP2-4.5,Pacific,Arctic,87.1
+EC-Earth3,2071-2100 SSP2-4.5,Indian,Atlantic,559.1
+EC-Earth3,2071-2100 SSP2-4.5,Indian,Pacific,626.7
+EC-Earth3,2071-2100 SSP2-4.5,Indian,Indian,2837.2
+EC-Earth3,2071-2100 SSP2-4.5,Indian,Arctic,0.9
+EC-Earth3,2071-2100 SSP2-4.5,Arctic,Atlantic,2312.0
+EC-Earth3,2071-2100 SSP2-4.5,Arctic,Pacific,1986.8
+EC-Earth3,2071-2100 SSP2-4.5,Arctic,Indian,103.6
+EC-Earth3,2071-2100 SSP2-4.5,Arctic,Arctic,677.4
+EC-Earth3,2071-2100 SSP5-8.5,Atlantic,Atlantic,9684.4
+EC-Earth3,2071-2100 SSP5-8.5,Atlantic,Pacific,2118.0
+EC-Earth3,2071-2100 SSP5-8.5,Atlantic,Indian,2928.7
+EC-Earth3,2071-2100 SSP5-8.5,Atlantic,Arctic,89.6
+EC-Earth3,2071-2100 SSP5-8.5,Pacific,Atlantic,2136.8
+EC-Earth3,2071-2100 SSP5-8.5,Pacific,Pacific,6604.2
+EC-Earth3,2071-2100 SSP5-8.5,Pacific,Indian,2483.2
+EC-Earth3,2071-2100 SSP5-8.5,Pacific,Arctic,112.0
+EC-Earth3,2071-2100 SSP5-8.5,Indian,Atlantic,671.0
+EC-Earth3,2071-2100 SSP5-8.5,Indian,Pacific,929.8
+EC-Earth3,2071-2100 SSP5-8.5,Indian,Indian,3555.0
+EC-Earth3,2071-2100 SSP5-8.5,Indian,Arctic,2.0
+EC-Earth3,2071-2100 SSP5-8.5,Arctic,Atlantic,2636.9
+EC-Earth3,2071-2100 SSP5-8.5,Arctic,Pacific,2171.2
+EC-Earth3,2071-2100 SSP5-8.5,Arctic,Indian,135.8
+EC-Earth3,2071-2100 SSP5-8.5,Arctic,Arctic,820.4
